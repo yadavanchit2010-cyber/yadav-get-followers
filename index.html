@@ -4,87 +4,76 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YADAV STUDY POINT | Class 11 MP Board</title>
+<title>यादव स्टडी पॉइंट</title>
+
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#f5f0ff;
- color:#28203b;
+ margin:0;font-family:Arial,sans-serif;
+ background:#f5f0ff;color:#28203b;
 }
 header{
  background:linear-gradient(120deg,#501080,#a52ac7,#ed4b9b);
- color:white;
- text-align:center;
- padding:30px 15px;
+ color:white;text-align:center;padding:30px 15px;
 }
 header h1{margin:0;font-size:30px}
-header p{margin-bottom:0}
 .search{
- width:90%;max-width:500px;
- padding:14px;margin:20px auto;
- display:block;border:1px solid #ddd;
- border-radius:12px;font-size:16px;
+ width:90%;max-width:500px;padding:14px;
+ margin:20px auto;display:block;
+ border:1px solid #ddd;border-radius:12px;
 }
 h2{text-align:center;color:#68249a}
 .subjects{
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:15px;padding:15px;
- max-width:750px;margin:auto;
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:15px;padding:15px;max-width:750px;margin:auto;
 }
 .subject{
  background:white;padding:22px 10px;
  border-radius:16px;text-align:center;
  box-shadow:0 3px 12px #00000012;
- cursor:pointer;border:2px solid transparent;
+ cursor:pointer;
 }
-.subject:hover{border-color:#b34bd5}
 .subject span{font-size:32px}
 .subject h3{margin-bottom:5px;color:#70289e}
-.subject p{margin:0;color:#777;font-size:13px}
-#chapters{
- max-width:700px;margin:20px auto;
- padding:15px;
-}
+#chapters{max-width:700px;margin:20px auto;padding:15px}
 .chapter{
  background:white;padding:16px;
  border-radius:12px;margin:10px 0;
 }
-.chapter button{
- background:#802eb1;color:white;
- border:0;padding:10px 15px;
- border-radius:8px;cursor:pointer;
+button{
+ background:#802eb1;color:white;border:0;
+ padding:10px 15px;border-radius:8px;
+ cursor:pointer;
 }
 .note{
  background:white;padding:20px;
  border-radius:14px;margin:15px;
- line-height:1.7;
+ line-height:1.8;
 }
+.note h3{color:#70289e}
 footer{
  background:#35104f;color:white;
  padding:20px;text-align:center;margin-top:35px;
 }
-@media(max-width:400px){
- .subjects{grid-template-columns:1fr 1fr}
-}
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>📚 YADAV STUDY POINT</h1>
-<p>Class 11th | MP Board | 2026-27</p>
-<p>आपकी पढ़ाई, हमारी जिम्मेदारी</p>
+<h1>📚 यादव स्टडी पॉइंट</h1>
+<p>कक्षा 11वीं | MP बोर्ड | 2026-27</p>
+<p>आपकी पढ़ाई, हमारी जिम्मेदारी ❤️</p>
 </header>
 
 <input class="search" id="search"
-placeholder="🔍 विषय खोजें..." oninput="searchSubjects()">
+placeholder="🔍 विषय खोजें..."
+oninput="searchSubjects()">
 
 <h2>📖 अपने विषय चुनें</h2>
 
 <div class="subjects" id="subjects">
+
 <div class="subject" onclick="openSubject('Physics')">
 <span>⚛️</span><h3>Physics</h3>
 <p>भौतिक विज्ञान</p></div>
@@ -104,54 +93,118 @@ placeholder="🔍 विषय खोजें..." oninput="searchSubjects()">
 <div class="subject" onclick="openSubject('English')">
 <span>🔤</span><h3>English</h3>
 <p>अंग्रेज़ी</p></div>
+
 </div>
 
 <div id="chapters"></div>
 
 <footer>
-<h3>YADAV STUDY POINT</h3>
-<p>Class 11th MP Board Study Website</p>
-<p>Made for Students ❤️</p>
+<h3>यादव स्टडी पॉइंट</h3>
+<p>कक्षा 11वीं MP बोर्ड अध्ययन वेबसाइट</p>
 </footer>
 
 <script>
+
 const data = {
-Physics: ["भौतिक जगत","मात्रक एवं मापन","सरल रेखा में गति","समतल में गति","गति के नियम"],
-Chemistry: ["रसायन विज्ञान की कुछ मूल अवधारणाएँ","परमाणु की संरचना","तत्वों का वर्गीकरण","रासायनिक आबंधन"],
-Biology: ["जीव जगत","जैविक वर्गीकरण","वनस्पति जगत","प्राणि जगत","पुष्पी पादपों की आकारिकी"],
-Hindi: ["नमक का दारोगा","मियाँ नसीरुद्दीन","अपठित गद्यांश","काव्य साहित्य"],
-English: ["The Portrait of a Lady","We're Not Afraid to Die","Discovering Tut","The Ailing Planet"]
+Physics:["भौतिक जगत","मात्रक एवं मापन","सरल रेखा में गति","समतल में गति","गति के नियम"],
+Chemistry:["रसायन विज्ञान की कुछ मूल अवधारणाएँ","परमाणु की संरचना","तत्वों का वर्गीकरण","रासायनिक आबंधन"],
+Biology:["जीव जगत","जैविक वर्गीकरण","वनस्पति जगत","प्राणि जगत","पुष्पी पादपों की आकारिकी"],
+Hindi:["नमक का दारोगा","मियाँ नसीरुद्दीन","अपठित गद्यांश","काव्य साहित्य"],
+English:["The Portrait of a Lady","We're Not Afraid to Die","Discovering Tut","The Ailing Planet"]
 };
 
+const biologyNotes = `
+<h2>जीव जगत (The Living World)</h2>
+
+<h3>1. जीव जगत का परिचय</h3>
+<p>पृथ्वी पर पाए जाने वाले सभी सजीवों के समूह को जीव जगत कहते हैं।</p>
+
+<h3>2. सजीवों के प्रमुख लक्षण</h3>
+<ul>
+<li>वृद्धि (Growth)</li>
+<li>प्रजनन (Reproduction)</li>
+<li>उपापचय (Metabolism)</li>
+<li>कोशिकीय संगठन (Cellular Organisation)</li>
+<li>चेतना (Consciousness)</li>
+</ul>
+
+<h3>3. वृद्धि</h3>
+<p>जीवों के आकार और भार में होने वाली स्थायी वृद्धि को वृद्धि कहते हैं।</p>
+
+<h3>4. प्रजनन</h3>
+<p>जीवों द्वारा अपने समान नई संतति उत्पन्न करने की प्रक्रिया प्रजनन कहलाती है।</p>
+
+<h3>5. उपापचय</h3>
+<p>जीवों के शरीर में होने वाली सभी रासायनिक क्रियाओं के योग को उपापचय कहते हैं।</p>
+
+<h3>6. चेतना</h3>
+<p>जीवों की वातावरण के प्रति प्रतिक्रिया करने की क्षमता चेतना कहलाती है।</p>
+
+<h3>7. जैव विविधता</h3>
+<p>पृथ्वी पर पाए जाने वाले विभिन्न प्रकार के जीवों की विविधता को जैव विविधता कहते हैं।</p>
+
+<h3>8. वर्गिकी</h3>
+<p>जीवों की पहचान, नामकरण और वर्गीकरण करने वाले विज्ञान को वर्गिकी कहते हैं।</p>
+
+<h3>9. वर्गीकरण की श्रेणियाँ</h3>
+<p>जगत → संघ/विभाग → वर्ग → गण → कुल → वंश → जाति</p>
+
+<h3>महत्वपूर्ण प्रश्न</h3>
+<ol>
+<li>जीव जगत किसे कहते हैं?</li>
+<li>उपापचय की परिभाषा लिखिए।</li>
+<li>जैव विविधता क्या है?</li>
+<li>वर्गिकी किसे कहते हैं?</li>
+<li>सजीवों के प्रमुख लक्षण लिखिए।</li>
+</ol>
+`;
+
 function openSubject(subject){
-let html="<h2>"+subject+" के अध्याय</h2>";
-data[subject].forEach((chapter,i)=>{
-html+=`<div class="chapter">
-<b>अध्याय ${i+1}: ${chapter}</b><br><br>
-<button onclick="showNote('${subject}',${i})">Notes देखें</button>
-</div>`;
-});
-document.getElementById("chapters").innerHTML=html;
-document.getElementById("chapters").scrollIntoView();
+ let html="<h2>"+subject+" के अध्याय</h2>";
+
+ data[subject].forEach((chapter,i)=>{
+ html+=`
+ <div class="chapter">
+ <b>अध्याय ${i+1}: ${chapter}</b><br><br>
+ <button onclick="showNote('${subject}',${i})">
+ Notes देखें
+ </button>
+ </div>`;
+ });
+
+ document.getElementById("chapters").innerHTML=html;
+ document.getElementById("chapters").scrollIntoView();
 }
 
 function showNote(subject,index){
-let chapter=data[subject][index];
-document.getElementById("chapters").innerHTML=`
-<div class="note">
-<h2>${chapter}</h2>
-<p>इस अध्याय के नोट्स जल्द जोड़े जाएँगे।</p>
-<p>यहाँ सरल भाषा में परिभाषाएँ, महत्वपूर्ण प्रश्न और उत्तर उपलब्ध होंगे।</p>
-<button onclick="openSubject('${subject}')">← वापस जाएँ</button>
-</div>`;
+ let chapter=data[subject][index];
+
+ if(subject==="Biology" && index===0){
+ document.getElementById("chapters").innerHTML=`
+ <div class="note">
+ ${biologyNotes}
+ <button onclick="openSubject('Biology')">← वापस जाएँ</button>
+ </div>`;
+ }else{
+ document.getElementById("chapters").innerHTML=`
+ <div class="note">
+ <h2>${chapter}</h2>
+ <p>इस अध्याय के नोट्स जल्द जोड़े जाएँगे।</p>
+ <button onclick="openSubject('${subject}')">← वापस जाएँ</button>
+ </div>`;
+ }
 }
 
 function searchSubjects(){
-let value=document.getElementById("search").value.toLowerCase();
-document.querySelectorAll(".subject").forEach(card=>{
-card.style.display=card.innerText.toLowerCase().includes(value)?"block":"none";
-});
+ let value=document.getElementById("search").value.toLowerCase();
+
+ document.querySelectorAll(".subject").forEach(card=>{
+ card.style.display=
+ card.innerText.toLowerCase().includes(value)?"block":"none";
+ });
 }
+
 </script>
 </body>
 </html>
+
