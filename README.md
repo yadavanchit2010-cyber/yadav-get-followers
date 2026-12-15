@@ -1,2 +1,2 @@
- yadav-study-point 
-YADAV STUDY POINT – Class 11 MP Board Study Website. Free Physics, Chemistry, Biology, Hindi and English Notes, Chapter-wise Study Material, Important Questions, MCQ Tests and PDF Notes for Students (2026–27).
+ यादव स्टडी पॉइंट – 
+कक्षा 11वीं MP बोर्ड के विद्यार्थियों के लिए निःशुल्क अध्ययन वेबसाइट। यहाँ भौतिक विज्ञान, रसायन विज्ञान, जीव विज्ञान, हिंदी और अंग्रेजी के अध्यायवार नोट्स, महत्वपूर्ण प्रश्न, MCQ टेस्ट और PDF उपलब्ध होंगे।
