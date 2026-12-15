@@ -1,2 +1,2 @@
- yadav-study-point
-यादव गेट फॉलोअर्स - इंस्टाग्राम ग्रोथ डेमो वेबसाइट, जिसमें आकर्षक बैंगनी और गुलाबी डिज़ाइन है।
+ yadav-study-point 
+YADAV STUDY POINT – Class 11 MP Board Study Website. Free Physics, Chemistry, Biology, Hindi and English Notes, Chapter-wise Study Material, Important Questions, MCQ Tests and PDF Notes for Students (2026–27).
