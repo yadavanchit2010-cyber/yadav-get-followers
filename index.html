@@ -7,6 +7,31 @@
 <title>YADAV GET FOLLOWERS</title>
 <style>
 *{box-sizing:border-box}
+<div class="card" id="loginBox">
+  <h2>💜 User Login / Register</h2>
+
+  <input id="email" type="email" placeholder="अपना Email लिखें">
+
+  <input id="password" type="password" placeholder="अपना Password लिखें">
+
+  <button onclick="registerUser()">Register</button>
+
+  <button onclick="loginUser()">Login</button>
+
+  <p id="loginMessage"></p>
+</div>
+
+<script>
+function registerUser(){
+  document.getElementById("loginMessage").innerText =
+  "Demo Register तैयार है। सुरक्षित अकाउंट के लिए Backend जोड़ना बाकी है।";
+}
+
+function loginUser(){
+  document.getElementById("loginMessage").innerText =
+  "Demo Login तैयार है। अभी वास्तविक Login चालू नहीं है।";
+}
+</script>
 body{
  margin:0;padding:20px;
  font-family:Arial,sans-serif;
