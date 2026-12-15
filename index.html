@@ -5,100 +5,128 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>YADAV GET FOLLOWERS</title>
+
 <style>
-*{box-sizing:border-box}
-<div class="card" id="loginBox">
-  <h2>💜 User Login / Register</h2>
-
-  <input id="email" type="email" placeholder="अपना Email लिखें">
-
-  <input id="password" type="password" placeholder="अपना Password लिखें">
-
-  <button onclick="registerUser()">Register</button>
-
-  <button onclick="loginUser()">Login</button>
-
-  <p id="loginMessage"></p>
-</div>
-
-<script>
-function registerUser(){
-  document.getElementById("loginMessage").innerText =
-  "Demo Register तैयार है। सुरक्षित अकाउंट के लिए Backend जोड़ना बाकी है।";
+* {
+  box-sizing: border-box;
 }
 
-function loginUser(){
-  document.getElementById("loginMessage").innerText =
-  "Demo Login तैयार है। अभी वास्तविक Login चालू नहीं है।";
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#250044,#8b00bd,#ff168b);
+  color: white;
+  min-height: 100vh;
+  text-align: center;
 }
-</script>
-body{
- margin:0;padding:20px;
- font-family:Arial,sans-serif;
- background:linear-gradient(135deg,#250044,#8b00bd,#ff168b);
- color:white;min-height:100vh;text-align:center
+
+.card {
+  max-width: 420px;
+  margin: 35px auto;
+  padding: 25px;
+  background: #210c35;
+  border: 1px solid #ff75d1;
+  border-radius: 22px;
+  box-shadow: 0 0 25px #ff36bb66;
 }
-.card{
- max-width:420px;margin:35px auto;
- padding:25px;background:#210c35;
- border:1px solid #ff75d1;
- border-radius:22px;
- box-shadow:0 0 25px #ff36bb66
+
+h1, h2 {
+  color: #ff8bda;
 }
-h1{color:#ff8bda}
-input,button{
- width:100%;padding:14px;margin:10px 0;
- border:0;border-radius:12px;font-size:16px
+
+input, button {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 0;
+  border-radius: 12px;
+  font-size: 16px;
 }
-button{
- background:linear-gradient(90deg,#a000ff,#ff168b);
- color:white;font-weight:bold
+
+button {
+  background: linear-gradient(90deg,#a000ff,#ff168b);
+  color: white;
+  font-weight: bold;
 }
-.stats{display:flex;gap:12px;margin-top:20px}
-.stats div{
- flex:1;background:#ffffff18;
- padding:15px;border-radius:12px
+
+.stats {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
 }
-h2{color:#ff8bda}
-small{color:#eac9ff}
+
+.stats div {
+  flex: 1;
+  background: #ffffff18;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+small {
+  color: #eac9ff;
+}
 </style>
 </head>
+
 <body>
+
 <div class="card">
-<h1>💜 YADAV GET FOLLOWERS 🩷</h1>
-<p>Instagram Growth Demo 🚀</p>
+  <h1>💜 YADAV GET FOLLOWERS 🩷</h1>
+  <p>Instagram Growth Demo 🚀</p>
 
-<input id="username" placeholder="Instagram Username">
+  <input id="username" placeholder="Instagram Username">
 
-<button onclick="showDemo()">CHECK GROWTH</button>
+  <button onclick="showDemo()">CHECK GROWTH</button>
 
-<div class="stats">
-<div>
-<h2 id="followers">0</h2>
-Followers
-</div>
-<div>
-<h2 id="likes">0</h2>
-Likes
-</div>
+  <div class="stats">
+    <div><h2 id="followers">0</h2>Followers</div>
+    <div><h2 id="likes">0</h2>Likes</div>
+  </div>
+
+  <p id="message">अपना Username डालें।</p>
+  <small>यह केवल Demo है। वास्तविक Followers नहीं बढ़ते।</small>
 </div>
 
-<p id="message">अपना Username डालें।</p>
-<small>यह केवल Demo है। वास्तविक Followers नहीं बढ़ते।</small>
+<div class="card">
+  <h2>💜 User Login / Register</h2>
+
+  <input type="email" placeholder="Email">
+
+  <input type="password" placeholder="Password">
+
+  <button onclick="demoLogin()">Login Demo</button>
+
+  <button onclick="demoRegister()">Register Demo</button>
+
+  <p id="loginMessage">यह अभी केवल Demo है।</p>
 </div>
 
 <script>
-function showDemo(){
- let user=document.getElementById("username").value.trim();
- if(!user){
- alert("Username डालें");
- return;
- }
- document.getElementById("followers").innerText="Demo";
- document.getElementById("likes").innerText="Demo";
- document.getElementById("message").innerText=
- "Welcome @"+user+"!";
+function showDemo() {
+  let user = document.getElementById("username").value.trim();
+
+  if (!user) {
+    alert("Username डालें");
+    return;
+  }
+
+  document.getElementById("followers").innerText = "Demo";
+  document.getElementById("likes").innerText = "Demo";
+  document.getElementById("message").innerText =
+    "Welcome @" + user + "!";
+}
+
+function demoLogin() {
+  document.getElementById("loginMessage").innerText =
+    "Login Demo तैयार है। वास्तविक Login अभी चालू नहीं है।";
+}
+
+function demoRegister() {
+  document.getElementById("loginMessage").innerText =
+    "Register Demo तैयार है। Backend जोड़ना बाकी है।";
 }
 </script>
+
 </body>
 </html>
