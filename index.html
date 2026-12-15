@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YADAV GET FOLLOWERS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:20px;
+ font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#250044,#8b00bd,#ff168b);
+ color:white;min-height:100vh;text-align:center
+}
+.card{
+ max-width:420px;margin:35px auto;
+ padding:25px;background:#210c35;
+ border:1px solid #ff75d1;
+ border-radius:22px;
+ box-shadow:0 0 25px #ff36bb66
+}
+h1{color:#ff8bda}
+input,button{
+ width:100%;padding:14px;margin:10px 0;
+ border:0;border-radius:12px;font-size:16px
+}
+button{
+ background:linear-gradient(90deg,#a000ff,#ff168b);
+ color:white;font-weight:bold
+}
+.stats{display:flex;gap:12px;margin-top:20px}
+.stats div{
+ flex:1;background:#ffffff18;
+ padding:15px;border-radius:12px
+}
+h2{color:#ff8bda}
+small{color:#eac9ff}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>💜 YADAV GET FOLLOWERS 🩷</h1>
+<p>Instagram Growth Demo 🚀</p>
+
+<input id="username" placeholder="Instagram Username">
+
+<button onclick="showDemo()">CHECK GROWTH</button>
+
+<div class="stats">
+<div>
+<h2 id="followers">0</h2>
+Followers
+</div>
+<div>
+<h2 id="likes">0</h2>
+Likes
+</div>
+</div>
+
+<p id="message">अपना Username डालें।</p>
+<small>यह केवल Demo है। वास्तविक Followers नहीं बढ़ते।</small>
+</div>
+
+<script>
+function showDemo(){
+ let user=document.getElementById("username").value.trim();
+ if(!user){
+ alert("Username डालें");
+ return;
+ }
+ document.getElementById("followers").innerText="Demo";
+ document.getElementById("likes").innerText="Demo";
+ document.getElementById("message").innerText=
+ "Welcome @"+user+"!";
+}
+</script>
+</body>
+</html>
